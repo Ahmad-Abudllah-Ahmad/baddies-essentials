@@ -4,9 +4,9 @@
   "description": "Baddies Essentials - Pakistan's Premier Fashion Marketplace",
   "private": true,
   "scripts": {
-    "dev": "node initiate && node initiate && next dev",
-    "build": "node initiate && node initiate && next build",
-    "start": "node initiate && node initiate && next start",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
     "lint": "next lint",
     "type-check": "tsc --noEmit"
   },
